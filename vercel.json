@@ -1,0 +1,7 @@
+{
+  "name": "guimpi-pedidos",
+  "outputDirectory": ".",
+  "routes": [
+    { "src": "/", "dest": "/pizzeria.html" }
+  ]
+}
